@@ -1,0 +1,74 @@
+ *{
+    margin: 0;
+    padding: 0;
+ }
+
+
+ .header1{
+    height: 50px;
+    background-color: bisque;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+ }
+
+ .text{
+    display: flex;
+    justify-content: space-between;
+ }
+
+ .word{
+    margin-right: 160px;
+    font-family: 'Times New Roman', Times, serif;
+ }
+
+ a{
+    text-decoration: none;
+    color:black;
+ }
+
+ .enlarge:hover{
+    font-size: 30px;
+ }
+
+ .profile{
+    margin-left: 20px;
+ }
+
+.header2{
+   margin-bottom: 4px;
+}
+ .subjects{
+    background-color: pink;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+ }
+
+ .sub{
+    font-weight: 700;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+ }
+
+ .chemistry{
+   display: block;
+   background-color: rgb(81, 81, 80);
+ }
+
+ .chapter{
+    border: 1px solid black;
+    height: 60px;
+    background-color: white;
+    border-radius: 7px;
+    margin-bottom: 5px;
+    font-size: 25px;
+    margin-left: 70px;
+    margin-right: 70px;
+    text-align: center;
+ }
+
+ 
